@@ -1,0 +1,79 @@
+.notes-container {
+  width: 90%;
+  margin: 30px auto;
+}
+
+.notes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-btn {
+  padding: 10px 20px;
+  background: #e74c3c;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.12);
+  color: #fff;
+}
+
+.add-btn {
+  padding: 12px 28px;
+  background: #4eaaff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  color: white;
+  margin: 15px 0;
+}
+
+.add-btn:hover {
+  background: #2f7fd8;
+}
+
+.note-card {
+  background: rgba(255,255,255,0.1);
+  padding: 18px;
+  border-radius: 12px;
+  margin: 12px 0;
+  animation: fadeIn 0.3s ease;
+}
+
+.note-card h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
